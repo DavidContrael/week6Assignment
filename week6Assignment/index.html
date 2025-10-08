@@ -1,0 +1,70 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1,user-scalable=no">
+  <title>Intro To Web GIS - Assignment 5</title>
+  <link rel="stylesheet" href="https://js.arcgis.com/4.33/esri/css/main.css">
+  <style>
+    html, body, #map {
+      padding: 0;
+      margin: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    #searchContainer {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 99;
+      background-color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      font-family: 'Times New Roman', Times, serif;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    #searchContainer input {
+      width: 200px;
+      padding: 4px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+    }
+
+    #searchContainer button {
+      padding: 4px 8px;
+      border: none;
+      background-color: #0079c1;
+      color: white;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    #searchContainer button:hover {
+      background-color: #005f8a;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <div id="searchContainer">
+    <input type="text" id="citySearch" placeholder="Enter city name">
+    <button id="zoomBtn">Go</button>
+  </div>
+
+
+  <div id="map"></div>
+
+ 
+  <script type="text/javascript" src="obj.js"></script>
+  <script type="module" src="map.js"></script>
+</body>
+
+</html>
